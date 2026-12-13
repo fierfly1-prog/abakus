@@ -1,0 +1,212 @@
+{
+ "de": {
+  "choose": [
+   "Hallo! Ich bin dein Lern-Freund. Wir schaffen das zusammen!"
+  ],
+  "hello": [
+   "Hallo! Schön, dass du da bist!",
+   "Lass uns zusammen üben!",
+   "Bereit für ein neues Abenteuer?"
+  ],
+  "start": [
+   "Du schaffst das!",
+   "Ganz ruhig, Kugel für Kugel.",
+   "Ich bin bei dir!"
+  ],
+  "right": [
+   "Super!",
+   "Toll gemacht!",
+   "Richtig!",
+   "Klasse, weiter so!",
+   "Wow, du bist richtig gut!"
+  ],
+  "wrong": [
+   "Fast! Schau nochmal genau hin.",
+   "Kein Problem, nächstes Mal klappt es!",
+   "Fehler helfen beim Lernen."
+  ],
+  "tryagain": [
+   "Nicht ganz. Versuch es nochmal!",
+   "Schau nochmal genau hin!"
+  ],
+  "stars3": [
+   "Wow, drei Sterne! Ich bin so stolz auf dich!"
+  ],
+  "stars2": [
+   "Sehr gut! Noch ein bisschen, dann gibt es drei Sterne!"
+  ],
+  "stars1": [
+   "Gut gekämpft! Wir üben das nochmal zusammen."
+  ],
+  "tip_five": [
+   "Denk an die Fünferfreunde!"
+  ],
+  "tip_ten": [
+   "Denk an die Zehnerfreunde! Eins auf die nächste Stange."
+  ],
+  "tip_bb": [
+   "Schiebe mehrere Kugeln auf einmal."
+  ],
+  "tip_sign": [
+   "Lies das Zeichen genau: plus oder minus?"
+  ],
+  "tip_rod": [
+   "Achte auf die richtige Stange!"
+  ],
+  "tip_count": [
+   "Zähle die Kugeln ganz langsam."
+  ],
+  "hint": [
+   "Hier ist ein Tipp für dich!"
+  ],
+  "show": [
+   "Pass gut auf, ich zeige es dir!"
+  ],
+  "_dict": {
+   "start": "Achtung, fertig, los!",
+   "plus": "plus",
+   "minus": "minus",
+   "end": "Das ergibt?"
+  }
+ },
+ "en": {
+  "choose": [
+   "Hi! I am your learning buddy. We can do this together!"
+  ],
+  "hello": [
+   "Hi! Great to see you!",
+   "Let's practise together!",
+   "Ready for a new adventure?"
+  ],
+  "start": [
+   "You can do it!",
+   "Nice and calm, bead by bead.",
+   "I am right here with you!"
+  ],
+  "right": [
+   "Super!",
+   "Well done!",
+   "Correct!",
+   "Awesome, keep going!",
+   "Wow, you are really good!"
+  ],
+  "wrong": [
+   "Almost! Look again carefully.",
+   "No problem, next time it works!",
+   "Mistakes help us learn."
+  ],
+  "tryagain": [
+   "Not quite. Try again!",
+   "Look again carefully!"
+  ],
+  "stars3": [
+   "Wow, three stars! I am so proud of you!"
+  ],
+  "stars2": [
+   "Very good! A little more and you get three stars!"
+  ],
+  "stars1": [
+   "Good effort! Let's practise this again together."
+  ],
+  "tip_five": [
+   "Think of the five friends!"
+  ],
+  "tip_ten": [
+   "Think of the ten friends! One on the next rod."
+  ],
+  "tip_bb": [
+   "Move several beads at once."
+  ],
+  "tip_sign": [
+   "Read the sign carefully: plus or minus?"
+  ],
+  "tip_rod": [
+   "Watch out for the right rod!"
+  ],
+  "tip_count": [
+   "Count the beads slowly."
+  ],
+  "hint": [
+   "Here is a tip for you!"
+  ],
+  "show": [
+   "Watch closely, I will show you!"
+  ],
+  "_dict": {
+   "start": "Ready, steady, go!",
+   "plus": "plus",
+   "minus": "minus",
+   "end": "That makes?"
+  }
+ },
+ "ar": {
+  "choose": [
+   "مرحبًا! أنا صديقك في التعلم. سننجح معًا!"
+  ],
+  "hello": [
+   "مرحبًا! سعيد برؤيتك!",
+   "هيا نتدرب معًا!",
+   "هل أنت مستعد لمغامرة جديدة؟"
+  ],
+  "start": [
+   "أنت تستطيع!",
+   "بهدوء، خرزة بعد خرزة.",
+   "أنا معك!"
+  ],
+  "right": [
+   "رائع!",
+   "أحسنت!",
+   "صحيح!",
+   "ممتاز، استمر!",
+   "واو، أنت ماهر جدًا!"
+  ],
+  "wrong": [
+   "تقريبًا! انظر مرة أخرى بعناية.",
+   "لا مشكلة، في المرة القادمة ستنجح!",
+   "الأخطاء تساعدنا على التعلم."
+  ],
+  "tryagain": [
+   "ليس تمامًا. حاول مرة أخرى!",
+   "انظر مرة أخرى بعناية!"
+  ],
+  "stars3": [
+   "واو، ثلاث نجوم! أنا فخور بك جدًا!"
+  ],
+  "stars2": [
+   "جيد جدًا! قليلًا بعد وستحصل على ثلاث نجوم!"
+  ],
+  "stars1": [
+   "محاولة جيدة! لنتدرب على هذا مرة أخرى معًا."
+  ],
+  "tip_five": [
+   "تذكر أصدقاء الخمسة!"
+  ],
+  "tip_ten": [
+   "تذكر أصدقاء العشرة! واحد على العمود التالي."
+  ],
+  "tip_bb": [
+   "حرّك عدة خرزات مرة واحدة."
+  ],
+  "tip_sign": [
+   "اقرأ الإشارة بعناية: جمع أم طرح؟"
+  ],
+  "tip_rod": [
+   "انتبه للعمود الصحيح!"
+  ],
+  "tip_count": [
+   "عُدّ الخرزات ببطء."
+  ],
+  "hint": [
+   "إليك تلميحًا!"
+  ],
+  "show": [
+   "انظر جيدًا، سأريك كيف!"
+  ],
+  "_dict": {
+   "start": "استعد، انطلق!",
+   "plus": "زائد",
+   "minus": "ناقص",
+   "end": "كم الناتج؟"
+  }
+ }
+}
